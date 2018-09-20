@@ -10,7 +10,7 @@
 
 * Install The Hacktronian : ```./install.sh```
 
-that's it.. after installing you can execute tool by typing **hacktronian**
+that's it.. after installation you can execute tool by typing **hacktronian**
 
 ### **Android :**
 
